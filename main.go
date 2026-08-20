@@ -1,7 +1,4 @@
-/*
-Copyright © 2026 NAME HERE <EMAIL ADDRESS>
-
-*/
+// Command casa is the casa CLI.
 package main
 
 import "github.com/zroger/casa/cmd"
